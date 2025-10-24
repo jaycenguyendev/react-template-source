@@ -1,0 +1,36 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always",
+    "source.organizeImports": "always",
+    "source.sortMembers": "always",
+    "source.addMissingImports": "always"
+  },
+  "cSpell.words": [
+    "agrs",
+    "Authen",
+    "clsx",
+    "commitlint",
+    "estree",
+    "Hehe",
+    "hookform",
+    "languagedetector",
+    "Lngs",
+    "lucide",
+    "nabla",
+    "Nuqs",
+    "Parens",
+    "reduxjs",
+    "shadcn",
+    "sonarjs",
+    "tailwindcss",
+    "tanstack",
+    "TFCC",
+    "topbar",
+    "trivago",
+    "tseslint",
+    "zustand"
+  ],
+  "eslint.useFlatConfig": true,
+  "typescript.tsdk": "node_modules/typescript/lib"
+}
